@@ -1,0 +1,14 @@
+PS C:\Users\User\Documents\GitHub\api-automation> pytest -v
+==================================================================== test session starts ====================================================================
+platform win32 -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User\Documents\GitHub\api-automation
+collected 4 items
+
+tests/test_reqres_api.py::test_get_posts_success PASSED                                                                                                [ 25%]
+tests/test_reqres_api.py::test_create_post_success PASSED                                                                                              [ 50%]
+tests/test_reqres_api.py::test_create_and_get_post PASSED                                                                                              [ 75%]
+tests/test_reqres_api.py::test_get_post_not_found PASSED                                                                                               [100%]
+
+===================================================================== 4 passed in 1.70s =====================================================================
+PS C:\Users\User\Documents\GitHub\api-automation>

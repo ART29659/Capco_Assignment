@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.1 (Python 3.13.5 on win32)" generated="2026-02-05T22:32:39.990533" rpa="false" schemaversion="5">
+<suite id="s1" name="Smoke Test" source="C:\Users\User\Documents\GitHub\mobile-automation\tests\smoke_test.robot">
+<test id="s1-t1" name="Open App Test" line="5">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>http://127.0.0.1:4723</arg>
+<arg>appium:platformName=Android</arg>
+<arg>appium:automationName=uiautomator2</arg>
+<arg>appium:deviceName=Android Emulator</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-02-05T22:32:40.769526" elapsed="5.818755"/>
+</kw>
+<status status="PASS" start="2026-02-05T22:32:40.768943" elapsed="5.819607"/>
+</test>
+<status status="PASS" start="2026-02-05T22:32:39.991558" elapsed="6.597439"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Smoke Test" id="s1" pass="1" fail="0" skip="0">Smoke Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
